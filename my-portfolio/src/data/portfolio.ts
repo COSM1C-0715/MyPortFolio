@@ -239,21 +239,21 @@ export const gameJams: GameJam[] = [
 
 export const certifications: Certification[] = [
   {
-    name: 'AI-900',
+    name: 'Microsoft Certified: Azure AI Fundamentals',
     date: '2024年6月合格',
     category: '',
     score: '700点',
     status: '取得済み',
   },
   {
-    name: 'MOS-PowerPoint',
+    name: 'Microsoft Office Specialist PowerPoint 2019',
     date: '2024年9月取得',
     category: 'ベンダー認定',
     score: null,
     status: '取得済み',
   },
   {
-    name: 'MOS Excel 365',
+    name: 'Microsoft Office Specialist Excel 2019',
     date: '2024年8月取得',
     category: 'ベンダー認定',
     score: null,
